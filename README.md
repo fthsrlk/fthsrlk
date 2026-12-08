@@ -32,9 +32,6 @@
   <a href="https://fatihsarlak.com" target="_blank">
     <img src="https://img.shields.io/badge/🌐_Website-FF5722?style=for-the-badge&labelColor=FF5722" alt="Website"/>
   </a>
-  <a href="https://x.com/fatihhars70" target="_blank">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white&labelColor=1DA1F2" alt="Twitter"/>
-  </a>
   <a href="https://github.com/fthsrlk" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=181717" alt="GitHub"/>
   </a>
